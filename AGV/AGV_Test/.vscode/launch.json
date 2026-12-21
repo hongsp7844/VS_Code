@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "AGV Debug",
+            "type": "cortex-debug",
+            "request": "attach",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/build/AGV_Test.elf",
+            "servertype": "openocd",
+            "serverpath": "C:/STM32/OpenOCD/bin/openocd.exe",
+            "armToolchainPath": "C:/STM32/Toolchain/bin",
+            "gdbPath": "C:/STM32/Toolchain/bin/arm-none-eabi-gdb.exe",
+            "showDevDebugOutput": "raw",
+            "device": "STM32F446RE",
+            "interface": "swd",
+            "configFiles": [
+                "interface/stlink.cfg",
+                "target/stm32f4x.cfg"
+            ],
+            "liveWatch": {
+                "enabled": true,
+                "samplesPerSecond": 10
+            }
+        }
+    ]
+}

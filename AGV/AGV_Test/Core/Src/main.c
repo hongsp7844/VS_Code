@@ -1,8 +1,12 @@
 #include "main.h"
 #include "gpio.h"
-
+#define ENCODER_CPR 4693.0f
 TIM_HandleTypeDef htim3;
-
+TIM_HandleTypeDef htim2;
+volatile int32_t encoder_count = 0;
+int32_t encoder_prev_count = 0;
+int32_t encoder_delta = 0;
+volatile float encoder_rpm = 0.0f;
 typedef enum
 {
     MOTOR_LEFT,
@@ -11,6 +15,7 @@ typedef enum
 
 void SystemClock_Config(void);
 void TIM3_PWM_Init(void);
+void TIM2_Encoder_Init(void);
 void Motor_Forward(MotorSide motor, uint32_t duty);
 void Motor_Reverse(MotorSide motor, uint32_t duty);
 void Motor_Stop(MotorSide motor);
@@ -21,24 +26,15 @@ int main(void)
   SystemClock_Config();
   MX_GPIO_Init();
   TIM3_PWM_Init();
-
+  TIM2_Encoder_Init(); 
   while (1)
   {
-      Motor_Forward(MOTOR_LEFT, 300);
-      Motor_Stop(MOTOR_RIGHT);
-      HAL_Delay(3000);
-
-      Motor_Stop(MOTOR_LEFT);
-      Motor_Forward(MOTOR_RIGHT, 300);
-      HAL_Delay(3000);
-
-      Motor_Forward(MOTOR_LEFT, 300);
-      Motor_Forward(MOTOR_RIGHT, 500);
-      HAL_Delay(3000);
-
-      Motor_Stop(MOTOR_LEFT);
-      Motor_Stop(MOTOR_RIGHT);
-      HAL_Delay(3000);
+    encoder_count = (int32_t)__HAL_TIM_GET_COUNTER(&htim2);
+    encoder_delta = (int32_t)((uint32_t)encoder_count -
+                              (uint32_t)encoder_prev_count);
+    encoder_rpm = (encoder_delta * 600.0f) / ENCODER_CPR;
+    encoder_prev_count = encoder_count;
+    HAL_Delay(100);
   }
 }
 
@@ -152,5 +148,39 @@ void Motor_Stop(MotorSide motor)
     else if (motor == MOTOR_RIGHT)
     {
         __HAL_TIM_SET_COMPARE(&htim3, TIM_CHANNEL_2, 0);
+    }
+}
+void TIM2_Encoder_Init(void)
+{
+    TIM_Encoder_InitTypeDef sConfig = {0};
+
+    __HAL_RCC_TIM2_CLK_ENABLE();
+
+    htim2.Instance = TIM2;
+    htim2.Init.Prescaler = 0;
+    htim2.Init.CounterMode = TIM_COUNTERMODE_UP;
+    htim2.Init.Period = 0xFFFFFFFF;
+    htim2.Init.ClockDivision = TIM_CLOCKDIVISION_DIV1;
+    htim2.Init.AutoReloadPreload = TIM_AUTORELOAD_PRELOAD_DISABLE;
+
+    sConfig.EncoderMode = TIM_ENCODERMODE_TI12;
+
+    sConfig.IC1Polarity = TIM_ICPOLARITY_RISING;
+    sConfig.IC1Selection = TIM_ICSELECTION_DIRECTTI;
+    sConfig.IC1Prescaler = TIM_ICPSC_DIV1;
+    sConfig.IC1Filter = 0;
+
+    sConfig.IC2Polarity = TIM_ICPOLARITY_RISING;
+    sConfig.IC2Selection = TIM_ICSELECTION_DIRECTTI;
+    sConfig.IC2Prescaler = TIM_ICPSC_DIV1;
+    sConfig.IC2Filter = 0;
+
+    if (HAL_TIM_Encoder_Init(&htim2, &sConfig) != HAL_OK)
+    {
+        Error_Handler();
+    }
+    if (HAL_TIM_Encoder_Start(&htim2, TIM_CHANNEL_ALL) != HAL_OK)
+    {
+        Error_Handler();
     }
 }
