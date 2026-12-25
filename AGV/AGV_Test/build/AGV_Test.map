@@ -2863,7 +2863,7 @@ LOAD C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/
                 0x08000000                g_pfnVectors
                 0x080001c4                        . = ALIGN (0x4)
 
-.text           0x080001c4     0x24c0
+.text           0x080001c4     0x2510
                 0x080001c4                        . = ALIGN (0x4)
  *(.text)
  .text          0x080001c4       0x30 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
@@ -2971,233 +2971,233 @@ LOAD C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/
  .text.HAL_Delay
                 0x08001dec       0x48 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
                 0x08001dec                HAL_Delay
- .text.main     0x08001e34       0x38 CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
+ .text.main     0x08001e34       0x88 CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
                 0x08001e34                main
  .text.TIM3_PWM_Init
-                0x08001e6c       0xe0 CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
-                0x08001e6c                TIM3_PWM_Init
+                0x08001ebc       0xe0 CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
+                0x08001ebc                TIM3_PWM_Init
  .text.SystemClock_Config
-                0x08001f4c       0xc0 CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
-                0x08001f4c                SystemClock_Config
+                0x08001f9c       0xc0 CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
+                0x08001f9c                SystemClock_Config
  .text.Error_Handler
-                0x0800200c        0xc CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
-                0x0800200c                Error_Handler
+                0x0800205c        0xc CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
+                0x0800205c                Error_Handler
  .text.TIM2_Encoder_Init
-                0x08002018       0xb0 CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
-                0x08002018                TIM2_Encoder_Init
+                0x08002068       0xb0 CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
+                0x08002068                TIM2_Encoder_Init
  .text.MX_GPIO_Init
-                0x080020c8      0x134 CMakeFiles/AGV_Test.dir/Core/Src/gpio.c.obj
-                0x080020c8                MX_GPIO_Init
+                0x08002118      0x134 CMakeFiles/AGV_Test.dir/Core/Src/gpio.c.obj
+                0x08002118                MX_GPIO_Init
  .text.NMI_Handler
-                0x080021fc        0x8 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
-                0x080021fc                NMI_Handler
+                0x0800224c        0x8 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
+                0x0800224c                NMI_Handler
  .text.HardFault_Handler
-                0x08002204        0x8 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08002204                HardFault_Handler
+                0x08002254        0x8 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
+                0x08002254                HardFault_Handler
  .text.MemManage_Handler
-                0x0800220c        0x8 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
-                0x0800220c                MemManage_Handler
+                0x0800225c        0x8 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
+                0x0800225c                MemManage_Handler
  .text.BusFault_Handler
-                0x08002214        0x8 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08002214                BusFault_Handler
+                0x08002264        0x8 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
+                0x08002264                BusFault_Handler
  .text.UsageFault_Handler
-                0x0800221c        0x8 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
-                0x0800221c                UsageFault_Handler
+                0x0800226c        0x8 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
+                0x0800226c                UsageFault_Handler
  .text.SVC_Handler
-                0x08002224        0xc CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08002224                SVC_Handler
+                0x08002274        0xc CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
+                0x08002274                SVC_Handler
  .text.DebugMon_Handler
-                0x08002230        0xc CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08002230                DebugMon_Handler
+                0x08002280        0xc CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
+                0x08002280                DebugMon_Handler
  .text.PendSV_Handler
-                0x0800223c        0xc CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
-                0x0800223c                PendSV_Handler
+                0x0800228c        0xc CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
+                0x0800228c                PendSV_Handler
  .text.SysTick_Handler
-                0x08002248        0xc CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08002248                SysTick_Handler
+                0x08002298        0xc CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
+                0x08002298                SysTick_Handler
  .text.HAL_MspInit
-                0x08002254       0x4c CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_hal_msp.c.obj
-                0x08002254                HAL_MspInit
+                0x080022a4       0x4c CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+                0x080022a4                HAL_MspInit
  .text.Reset_Handler
-                0x080022a0       0x50 CMakeFiles/AGV_Test.dir/startup_stm32f446xx.s.obj
-                0x080022a0                Reset_Handler
+                0x080022f0       0x50 CMakeFiles/AGV_Test.dir/startup_stm32f446xx.s.obj
+                0x080022f0                Reset_Handler
  .text.Default_Handler
-                0x080022f0        0x2 CMakeFiles/AGV_Test.dir/startup_stm32f446xx.s.obj
-                0x080022f0                RTC_Alarm_IRQHandler
-                0x080022f0                EXTI2_IRQHandler
-                0x080022f0                TIM8_CC_IRQHandler
-                0x080022f0                FMPI2C1_EV_IRQHandler
-                0x080022f0                SPI4_IRQHandler
-                0x080022f0                TIM1_CC_IRQHandler
-                0x080022f0                DMA2_Stream5_IRQHandler
-                0x080022f0                DMA1_Stream5_IRQHandler
-                0x080022f0                PVD_IRQHandler
-                0x080022f0                SDIO_IRQHandler
-                0x080022f0                TAMP_STAMP_IRQHandler
-                0x080022f0                CAN2_RX1_IRQHandler
-                0x080022f0                EXTI3_IRQHandler
-                0x080022f0                TIM8_TRG_COM_TIM14_IRQHandler
-                0x080022f0                TIM1_UP_TIM10_IRQHandler
-                0x080022f0                TIM8_UP_TIM13_IRQHandler
-                0x080022f0                I2C3_ER_IRQHandler
-                0x080022f0                EXTI0_IRQHandler
-                0x080022f0                I2C2_EV_IRQHandler
-                0x080022f0                DMA1_Stream2_IRQHandler
-                0x080022f0                CAN1_RX0_IRQHandler
-                0x080022f0                FPU_IRQHandler
-                0x080022f0                OTG_HS_WKUP_IRQHandler
-                0x080022f0                CAN2_SCE_IRQHandler
-                0x080022f0                DMA2_Stream2_IRQHandler
-                0x080022f0                SPI1_IRQHandler
-                0x080022f0                TIM6_DAC_IRQHandler
-                0x080022f0                TIM1_BRK_TIM9_IRQHandler
-                0x080022f0                DCMI_IRQHandler
-                0x080022f0                CAN2_RX0_IRQHandler
-                0x080022f0                DMA2_Stream3_IRQHandler
-                0x080022f0                SAI2_IRQHandler
-                0x080022f0                USART6_IRQHandler
-                0x080022f0                USART3_IRQHandler
-                0x080022f0                CAN1_RX1_IRQHandler
-                0x080022f0                UART5_IRQHandler
-                0x080022f0                DMA2_Stream0_IRQHandler
-                0x080022f0                TIM4_IRQHandler
-                0x080022f0                QUADSPI_IRQHandler
-                0x080022f0                I2C1_EV_IRQHandler
-                0x080022f0                DMA1_Stream6_IRQHandler
-                0x080022f0                DMA1_Stream1_IRQHandler
-                0x080022f0                UART4_IRQHandler
-                0x080022f0                TIM3_IRQHandler
-                0x080022f0                RCC_IRQHandler
-                0x080022f0                TIM8_BRK_TIM12_IRQHandler
-                0x080022f0                Default_Handler
-                0x080022f0                CEC_IRQHandler
-                0x080022f0                EXTI15_10_IRQHandler
-                0x080022f0                ADC_IRQHandler
-                0x080022f0                DMA1_Stream7_IRQHandler
-                0x080022f0                TIM7_IRQHandler
-                0x080022f0                CAN2_TX_IRQHandler
-                0x080022f0                TIM5_IRQHandler
-                0x080022f0                DMA2_Stream7_IRQHandler
-                0x080022f0                I2C3_EV_IRQHandler
-                0x080022f0                EXTI9_5_IRQHandler
-                0x080022f0                RTC_WKUP_IRQHandler
-                0x080022f0                SPDIF_RX_IRQHandler
-                0x080022f0                SPI2_IRQHandler
-                0x080022f0                OTG_HS_EP1_IN_IRQHandler
-                0x080022f0                DMA1_Stream0_IRQHandler
-                0x080022f0                CAN1_TX_IRQHandler
-                0x080022f0                FMPI2C1_ER_IRQHandler
-                0x080022f0                EXTI4_IRQHandler
-                0x080022f0                OTG_HS_EP1_OUT_IRQHandler
-                0x080022f0                WWDG_IRQHandler
-                0x080022f0                TIM2_IRQHandler
-                0x080022f0                OTG_FS_WKUP_IRQHandler
-                0x080022f0                TIM1_TRG_COM_TIM11_IRQHandler
-                0x080022f0                OTG_HS_IRQHandler
-                0x080022f0                EXTI1_IRQHandler
-                0x080022f0                USART2_IRQHandler
-                0x080022f0                I2C2_ER_IRQHandler
-                0x080022f0                DMA2_Stream1_IRQHandler
-                0x080022f0                CAN1_SCE_IRQHandler
-                0x080022f0                FLASH_IRQHandler
-                0x080022f0                DMA2_Stream4_IRQHandler
-                0x080022f0                USART1_IRQHandler
-                0x080022f0                OTG_FS_IRQHandler
-                0x080022f0                SPI3_IRQHandler
-                0x080022f0                DMA1_Stream4_IRQHandler
-                0x080022f0                I2C1_ER_IRQHandler
-                0x080022f0                FMC_IRQHandler
-                0x080022f0                DMA2_Stream6_IRQHandler
-                0x080022f0                SAI1_IRQHandler
-                0x080022f0                DMA1_Stream3_IRQHandler
- *fill*         0x080022f2        0x2 
+                0x08002340        0x2 CMakeFiles/AGV_Test.dir/startup_stm32f446xx.s.obj
+                0x08002340                RTC_Alarm_IRQHandler
+                0x08002340                EXTI2_IRQHandler
+                0x08002340                TIM8_CC_IRQHandler
+                0x08002340                FMPI2C1_EV_IRQHandler
+                0x08002340                SPI4_IRQHandler
+                0x08002340                TIM1_CC_IRQHandler
+                0x08002340                DMA2_Stream5_IRQHandler
+                0x08002340                DMA1_Stream5_IRQHandler
+                0x08002340                PVD_IRQHandler
+                0x08002340                SDIO_IRQHandler
+                0x08002340                TAMP_STAMP_IRQHandler
+                0x08002340                CAN2_RX1_IRQHandler
+                0x08002340                EXTI3_IRQHandler
+                0x08002340                TIM8_TRG_COM_TIM14_IRQHandler
+                0x08002340                TIM1_UP_TIM10_IRQHandler
+                0x08002340                TIM8_UP_TIM13_IRQHandler
+                0x08002340                I2C3_ER_IRQHandler
+                0x08002340                EXTI0_IRQHandler
+                0x08002340                I2C2_EV_IRQHandler
+                0x08002340                DMA1_Stream2_IRQHandler
+                0x08002340                CAN1_RX0_IRQHandler
+                0x08002340                FPU_IRQHandler
+                0x08002340                OTG_HS_WKUP_IRQHandler
+                0x08002340                CAN2_SCE_IRQHandler
+                0x08002340                DMA2_Stream2_IRQHandler
+                0x08002340                SPI1_IRQHandler
+                0x08002340                TIM6_DAC_IRQHandler
+                0x08002340                TIM1_BRK_TIM9_IRQHandler
+                0x08002340                DCMI_IRQHandler
+                0x08002340                CAN2_RX0_IRQHandler
+                0x08002340                DMA2_Stream3_IRQHandler
+                0x08002340                SAI2_IRQHandler
+                0x08002340                USART6_IRQHandler
+                0x08002340                USART3_IRQHandler
+                0x08002340                CAN1_RX1_IRQHandler
+                0x08002340                UART5_IRQHandler
+                0x08002340                DMA2_Stream0_IRQHandler
+                0x08002340                TIM4_IRQHandler
+                0x08002340                QUADSPI_IRQHandler
+                0x08002340                I2C1_EV_IRQHandler
+                0x08002340                DMA1_Stream6_IRQHandler
+                0x08002340                DMA1_Stream1_IRQHandler
+                0x08002340                UART4_IRQHandler
+                0x08002340                TIM3_IRQHandler
+                0x08002340                RCC_IRQHandler
+                0x08002340                TIM8_BRK_TIM12_IRQHandler
+                0x08002340                Default_Handler
+                0x08002340                CEC_IRQHandler
+                0x08002340                EXTI15_10_IRQHandler
+                0x08002340                ADC_IRQHandler
+                0x08002340                DMA1_Stream7_IRQHandler
+                0x08002340                TIM7_IRQHandler
+                0x08002340                CAN2_TX_IRQHandler
+                0x08002340                TIM5_IRQHandler
+                0x08002340                DMA2_Stream7_IRQHandler
+                0x08002340                I2C3_EV_IRQHandler
+                0x08002340                EXTI9_5_IRQHandler
+                0x08002340                RTC_WKUP_IRQHandler
+                0x08002340                SPDIF_RX_IRQHandler
+                0x08002340                SPI2_IRQHandler
+                0x08002340                OTG_HS_EP1_IN_IRQHandler
+                0x08002340                DMA1_Stream0_IRQHandler
+                0x08002340                CAN1_TX_IRQHandler
+                0x08002340                FMPI2C1_ER_IRQHandler
+                0x08002340                EXTI4_IRQHandler
+                0x08002340                OTG_HS_EP1_OUT_IRQHandler
+                0x08002340                WWDG_IRQHandler
+                0x08002340                TIM2_IRQHandler
+                0x08002340                OTG_FS_WKUP_IRQHandler
+                0x08002340                TIM1_TRG_COM_TIM11_IRQHandler
+                0x08002340                OTG_HS_IRQHandler
+                0x08002340                EXTI1_IRQHandler
+                0x08002340                USART2_IRQHandler
+                0x08002340                I2C2_ER_IRQHandler
+                0x08002340                DMA2_Stream1_IRQHandler
+                0x08002340                CAN1_SCE_IRQHandler
+                0x08002340                FLASH_IRQHandler
+                0x08002340                DMA2_Stream4_IRQHandler
+                0x08002340                USART1_IRQHandler
+                0x08002340                OTG_FS_IRQHandler
+                0x08002340                SPI3_IRQHandler
+                0x08002340                DMA1_Stream4_IRQHandler
+                0x08002340                I2C1_ER_IRQHandler
+                0x08002340                FMC_IRQHandler
+                0x08002340                DMA2_Stream6_IRQHandler
+                0x08002340                SAI1_IRQHandler
+                0x08002340                DMA1_Stream3_IRQHandler
+ *fill*         0x08002342        0x2 
  .text.__udivmoddi4
-                0x080022f4      0x320 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
-                0x080022f4                __udivmoddi4
- .text.memset   0x08002614       0x10 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
-                0x08002614                memset
+                0x08002344      0x320 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+                0x08002344                __udivmoddi4
+ .text.memset   0x08002664       0x10 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+                0x08002664                memset
  .text.__libc_init_array
-                0x08002624       0x48 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
-                0x08002624                __libc_init_array
+                0x08002674       0x48 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+                0x08002674                __libc_init_array
  *(.glue_7)
- .glue_7        0x0800266c        0x0 linker stubs
+ .glue_7        0x080026bc        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x0800266c        0x0 linker stubs
+ .glue_7t       0x080026bc        0x0 linker stubs
  *(.eh_frame)
- .eh_frame      0x0800266c        0x0 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .eh_frame      0x080026bc        0x0 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  *(.init)
- .init          0x0800266c        0x4 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x0800266c                _init
- .init          0x08002670        0x8 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .init          0x080026bc        0x4 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x080026bc                _init
+ .init          0x080026c0        0x8 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
  *(.fini)
- .fini          0x08002678        0x4 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x08002678                _fini
- .fini          0x0800267c        0x8 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
-                0x08002684                        . = ALIGN (0x4)
-                0x08002684                        _etext = .
+ .fini          0x080026c8        0x4 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x080026c8                _fini
+ .fini          0x080026cc        0x8 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x080026d4                        . = ALIGN (0x4)
+                0x080026d4                        _etext = .
 
-.vfp11_veneer   0x08002684        0x0
- .vfp11_veneer  0x08002684        0x0 linker stubs
+.vfp11_veneer   0x080026d4        0x0
+ .vfp11_veneer  0x080026d4        0x0 linker stubs
 
-.v4_bx          0x08002684        0x0
- .v4_bx         0x08002684        0x0 linker stubs
+.v4_bx          0x080026d4        0x0
+ .v4_bx         0x080026d4        0x0 linker stubs
 
-.iplt           0x08002684        0x0
- .iplt          0x08002684        0x0 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.iplt           0x080026d4        0x0
+ .iplt          0x080026d4        0x0 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.rodata         0x08002684       0x10
-                0x08002684                        . = ALIGN (0x4)
+.rodata         0x080026d4       0x10
+                0x080026d4                        . = ALIGN (0x4)
  *(.rodata)
  *(.rodata*)
  .rodata.AHBPrescTable
-                0x08002684       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
-                0x08002684                AHBPrescTable
-                0x08002694                        . = ALIGN (0x4)
+                0x080026d4       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
+                0x080026d4                AHBPrescTable
+                0x080026e4                        . = ALIGN (0x4)
 
-.ARM.extab      0x08002694        0x0
-                0x08002694                        . = ALIGN (0x4)
+.ARM.extab      0x080026e4        0x0
+                0x080026e4                        . = ALIGN (0x4)
  *(.ARM.extab* .gnu.linkonce.armextab.*)
-                0x08002694                        . = ALIGN (0x4)
+                0x080026e4                        . = ALIGN (0x4)
 
-.ARM            0x08002694        0x8
-                0x08002694                        . = ALIGN (0x4)
-                0x08002694                        __exidx_start = .
+.ARM            0x080026e4        0x8
+                0x080026e4                        . = ALIGN (0x4)
+                0x080026e4                        __exidx_start = .
  *(.ARM.exidx*)
  .ARM.exidx.text.__udivmoddi4
-                0x08002694        0x8 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
-                0x0800269c                        __exidx_end = .
-                0x0800269c                        . = ALIGN (0x4)
+                0x080026e4        0x8 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+                0x080026ec                        __exidx_end = .
+                0x080026ec                        . = ALIGN (0x4)
 
-.preinit_array  0x0800269c        0x0
-                0x0800269c                        . = ALIGN (0x4)
-                0x0800269c                        PROVIDE (__preinit_array_start = .)
+.preinit_array  0x080026ec        0x0
+                0x080026ec                        . = ALIGN (0x4)
+                0x080026ec                        PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x0800269c                        PROVIDE (__preinit_array_end = .)
-                0x0800269c                        . = ALIGN (0x4)
+                0x080026ec                        PROVIDE (__preinit_array_end = .)
+                0x080026ec                        . = ALIGN (0x4)
 
-.init_array     0x0800269c        0x4
-                0x0800269c                        . = ALIGN (0x4)
-                0x0800269c                        PROVIDE (__init_array_start = .)
+.init_array     0x080026ec        0x4
+                0x080026ec                        . = ALIGN (0x4)
+                0x080026ec                        PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array*)
- .init_array    0x0800269c        0x4 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
-                0x080026a0                        PROVIDE (__init_array_end = .)
-                0x080026a0                        . = ALIGN (0x4)
+ .init_array    0x080026ec        0x4 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x080026f0                        PROVIDE (__init_array_end = .)
+                0x080026f0                        . = ALIGN (0x4)
 
-.fini_array     0x080026a0        0x4
-                0x080026a0                        . = ALIGN (0x4)
+.fini_array     0x080026f0        0x4
+                0x080026f0                        . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x080026a0        0x4 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .fini_array    0x080026f0        0x4 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
                 [!provide]                        PROVIDE (__fini_array_end = .)
-                0x080026a4                        . = ALIGN (0x4)
-                0x080026a4                        _sidata = LOADADDR (.data)
+                0x080026f4                        . = ALIGN (0x4)
+                0x080026f4                        _sidata = LOADADDR (.data)
 
-.rel.dyn        0x080026a4        0x0
- .rel.iplt      0x080026a4        0x0 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.rel.dyn        0x080026f4        0x0
+ .rel.iplt      0x080026f4        0x0 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.data           0x20000000        0xc load address 0x080026a4
+.data           0x20000000        0xc load address 0x080026f4
                 0x20000000                        . = ALIGN (0x4)
                 0x20000000                        _sdata = .
  *(.data)
@@ -3217,16 +3217,16 @@ LOAD C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/
  *fill*         0x20000009        0x3 
 
 .tm_clone_table
-                0x2000000c        0x0 load address 0x080026b0
+                0x2000000c        0x0 load address 0x08002700
  .tm_clone_table
                 0x2000000c        0x0 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  .tm_clone_table
                 0x2000000c        0x0 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtend.o
 
-.igot.plt       0x2000000c        0x0 load address 0x080026b0
+.igot.plt       0x2000000c        0x0 load address 0x08002700
  .igot.plt      0x2000000c        0x0 C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.tdata          0x2000000c        0x0 load address 0x080026b0
+.tdata          0x2000000c        0x0 load address 0x08002700
  *(.tdata .tdata.* .gnu.linkonce.td.*)
                 0x2000000c                        . = ALIGN (0x4)
                 0x2000000c                        _edata = .
@@ -3243,7 +3243,7 @@ LOAD C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/
                 [!provide]                        PROVIDE (__data_source_end = __tdata_source_end)
                 [!provide]                        PROVIDE (__data_source_size = (__data_source_end - __data_source))
 
-.tbss           0x2000000c        0x0 load address 0x080026b0
+.tbss           0x2000000c        0x0 load address 0x08002700
                 0x2000000c                        _sbss = .
                 0x2000000c                        __bss_start__ = _sbss
  *(.tbss .tbss.*)
@@ -3260,7 +3260,7 @@ LOAD C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/
                 [!provide]                        PROVIDE (__arm32_tls_tcb_offset = MAX (0x8, __tls_align))
                 [!provide]                        PROVIDE (__arm64_tls_tcb_offset = MAX (0x10, __tls_align))
 
-.bss            0x2000000c       0xb4 load address 0x080026b0
+.bss            0x2000000c       0xc0 load address 0x08002700
  *(.bss)
  *(.bss*)
  .bss.completed.1
@@ -3276,25 +3276,35 @@ LOAD C:/STM32/Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/
  .bss.encoder_count
                 0x200000bc        0x4 CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
                 0x200000bc                encoder_count
+ .bss.encoder_prev_count
+                0x200000c0        0x4 CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
+                0x200000c0                encoder_prev_count
+ .bss.encoder_delta
+                0x200000c4        0x4 CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
+                0x200000c4                encoder_delta
+ .bss.encoder_rpm
+                0x200000c8        0x4 CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
+                0x200000c8                encoder_rpm
  *(COMMON)
-                0x200000c0                        . = ALIGN (0x4)
-                0x200000c0                        _ebss = .
-                0x200000c0                        __bss_end__ = _ebss
+                0x200000cc                        . = ALIGN (0x4)
+                0x200000cc                        _ebss = .
+                0x200000cc                        __bss_end__ = _ebss
                 [!provide]                        PROVIDE (__bss_end = .)
                 [!provide]                        PROVIDE (__non_tls_bss_start = ADDR (.bss))
                 [!provide]                        PROVIDE (__bss_start = __tbss_start)
                 [!provide]                        PROVIDE (__bss_size = (__bss_end - __bss_start))
 
 ._user_heap_stack
-                0x200000c0      0x600 load address 0x080026b0
-                0x200000c0                        . = ALIGN (0x8)
+                0x200000cc      0x604 load address 0x08002700
+                0x200000d0                        . = ALIGN (0x8)
+ *fill*         0x200000cc        0x4 
                 [!provide]                        PROVIDE (end = .)
-                0x200000c0                        PROVIDE (_end = .)
-                0x200002c0                        . = (. + _Min_Heap_Size)
- *fill*         0x200000c0      0x200 
-                0x200006c0                        . = (. + _Min_Stack_Size)
- *fill*         0x200002c0      0x400 
-                0x200006c0                        . = ALIGN (0x8)
+                0x200000d0                        PROVIDE (_end = .)
+                0x200002d0                        . = (. + _Min_Heap_Size)
+ *fill*         0x200000d0      0x200 
+                0x200006d0                        . = (. + _Min_Stack_Size)
+ *fill*         0x200002d0      0x400 
+                0x200006d0                        . = ALIGN (0x8)
 
 /DISCARD/
  libc.a:*(*)
@@ -3372,7 +3382,7 @@ LOAD linker stubs
  .comment       0x00000046        0x0 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_hal_msp.c.obj
                                  0x47 (size before relaxing)
 
-.debug_info     0x00000000     0x7663
+.debug_info     0x00000000     0x76a2
  .debug_info    0x00000000      0x54a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_info    0x0000054a      0x8ff cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
  .debug_info    0x00000e49      0x960 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj
@@ -3380,11 +3390,11 @@ LOAD linker stubs
  .debug_info    0x00001eb4     0x299d cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
  .debug_info    0x00004851      0xdaa cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .debug_info    0x000055fb      0x99a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
- .debug_info    0x00005f95      0xeda CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
- .debug_info    0x00006e6f      0x419 CMakeFiles/AGV_Test.dir/Core/Src/gpio.c.obj
- .debug_info    0x00007288      0x112 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
- .debug_info    0x0000739a      0x299 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_hal_msp.c.obj
- .debug_info    0x00007633       0x30 CMakeFiles/AGV_Test.dir/startup_stm32f446xx.s.obj
+ .debug_info    0x00005f95      0xf19 CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
+ .debug_info    0x00006eae      0x419 CMakeFiles/AGV_Test.dir/Core/Src/gpio.c.obj
+ .debug_info    0x000072c7      0x112 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_info    0x000073d9      0x299 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_info    0x00007672       0x30 CMakeFiles/AGV_Test.dir/startup_stm32f446xx.s.obj
 
 .debug_abbrev   0x00000000     0x1472
  .debug_abbrev  0x00000000      0x11a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
@@ -3427,7 +3437,7 @@ LOAD linker stubs
                 0x00000868       0x28 CMakeFiles/AGV_Test.dir/startup_stm32f446xx.s.obj
 
 .debug_rnglists
-                0x00000000      0x687
+                0x00000000      0x688
  .debug_rnglists
                 0x00000000       0x1a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_rnglists
@@ -3443,17 +3453,17 @@ LOAD linker stubs
  .debug_rnglists
                 0x00000515       0xaf cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
  .debug_rnglists
-                0x000005c4       0x40 CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
+                0x000005c4       0x41 CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
  .debug_rnglists
-                0x00000604       0x14 CMakeFiles/AGV_Test.dir/Core/Src/gpio.c.obj
+                0x00000605       0x14 CMakeFiles/AGV_Test.dir/Core/Src/gpio.c.obj
  .debug_rnglists
-                0x00000618       0x43 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
+                0x00000619       0x43 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
  .debug_rnglists
-                0x0000065b       0x13 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+                0x0000065c       0x13 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_hal_msp.c.obj
  .debug_rnglists
-                0x0000066e       0x19 CMakeFiles/AGV_Test.dir/startup_stm32f446xx.s.obj
+                0x0000066f       0x19 CMakeFiles/AGV_Test.dir/startup_stm32f446xx.s.obj
 
-.debug_macro    0x00000000    0x20a8e
+.debug_macro    0x00000000    0x20a94
  .debug_macro   0x00000000      0x1c4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_macro   0x000001c4      0xaea cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_macro   0x00000cae       0x2e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
@@ -3499,12 +3509,12 @@ LOAD linker stubs
  .debug_macro   0x0001fd87      0x1c5 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
  .debug_macro   0x0001ff4c      0x1c4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .debug_macro   0x00020110      0x224 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
- .debug_macro   0x00020334      0x1dc CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
- .debug_macro   0x00020510      0x1d8 CMakeFiles/AGV_Test.dir/Core/Src/gpio.c.obj
- .debug_macro   0x000206e8      0x1d8 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
- .debug_macro   0x000208c0      0x1ce CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_macro   0x00020334      0x1e2 CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
+ .debug_macro   0x00020516      0x1d8 CMakeFiles/AGV_Test.dir/Core/Src/gpio.c.obj
+ .debug_macro   0x000206ee      0x1d8 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_macro   0x000208c6      0x1ce CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_hal_msp.c.obj
 
-.debug_line     0x00000000     0x8de6
+.debug_line     0x00000000     0x8dfe
  .debug_line    0x00000000      0x58b cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_line    0x0000058b      0xc20 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
  .debug_line    0x000011ab     0x12d8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj
@@ -3512,36 +3522,36 @@ LOAD linker stubs
  .debug_line    0x00002dcf     0x358f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
  .debug_line    0x0000635e      0xae9 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .debug_line    0x00006e47      0x80a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
- .debug_line    0x00007651      0x6d5 CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
- .debug_line    0x00007d26      0x56d CMakeFiles/AGV_Test.dir/Core/Src/gpio.c.obj
- .debug_line    0x00008293      0x5c4 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
- .debug_line    0x00008857      0x515 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_hal_msp.c.obj
- .debug_line    0x00008d6c       0x7a CMakeFiles/AGV_Test.dir/startup_stm32f446xx.s.obj
+ .debug_line    0x00007651      0x6ed CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
+ .debug_line    0x00007d3e      0x56d CMakeFiles/AGV_Test.dir/Core/Src/gpio.c.obj
+ .debug_line    0x000082ab      0x5c4 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_line    0x0000886f      0x515 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_line    0x00008d84       0x7a CMakeFiles/AGV_Test.dir/startup_stm32f446xx.s.obj
 
-.debug_str      0x00000000    0xca67a
- .debug_str     0x00000000    0xca67a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
+.debug_str      0x00000000    0xca6c1
+ .debug_str     0x00000000    0xca6c1 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
                               0xc7b31 (size before relaxing)
- .debug_str     0x000ca67a        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
+ .debug_str     0x000ca6c1        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
                               0xc7f6a (size before relaxing)
- .debug_str     0x000ca67a        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj
+ .debug_str     0x000ca6c1        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj
                               0xc7f9d (size before relaxing)
- .debug_str     0x000ca67a        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
+ .debug_str     0x000ca6c1        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
                               0xc7cac (size before relaxing)
- .debug_str     0x000ca67a        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
+ .debug_str     0x000ca6c1        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
                               0xc8e96 (size before relaxing)
- .debug_str     0x000ca67a        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+ .debug_str     0x000ca6c1        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
                               0xc844d (size before relaxing)
- .debug_str     0x000ca67a        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+ .debug_str     0x000ca6c1        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
                               0xc86f6 (size before relaxing)
- .debug_str     0x000ca67a        0x0 CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
-                              0xc83f2 (size before relaxing)
- .debug_str     0x000ca67a        0x0 CMakeFiles/AGV_Test.dir/Core/Src/gpio.c.obj
+ .debug_str     0x000ca6c1        0x0 CMakeFiles/AGV_Test.dir/Core/Src/main.c.obj
+                              0xc8439 (size before relaxing)
+ .debug_str     0x000ca6c1        0x0 CMakeFiles/AGV_Test.dir/Core/Src/gpio.c.obj
                               0xc7b5e (size before relaxing)
- .debug_str     0x000ca67a        0x0 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_str     0x000ca6c1        0x0 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_it.c.obj
                               0xc79e2 (size before relaxing)
- .debug_str     0x000ca67a        0x0 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_str     0x000ca6c1        0x0 CMakeFiles/AGV_Test.dir/Core/Src/stm32f4xx_hal_msp.c.obj
                               0xc7a81 (size before relaxing)
- .debug_str     0x000ca67a        0x0 CMakeFiles/AGV_Test.dir/startup_stm32f446xx.s.obj
+ .debug_str     0x000ca6c1        0x0 CMakeFiles/AGV_Test.dir/startup_stm32f446xx.s.obj
                                  0x68 (size before relaxing)
 
 .debug_frame    0x00000000     0x2300
